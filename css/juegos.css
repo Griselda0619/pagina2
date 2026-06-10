@@ -1,0 +1,82 @@
+h1{
+
+color:rgba(255, 0, 0, 0.747);
+font-size:45px;
+font-family:'Arial'; 
+}
+h2{
+
+color:rgba(0, 255, 34, 0.445);
+font-size:35px;
+}
+h3{
+
+color:rgb(148, 255, 127);
+font-size:30px;
+}
+
+p{
+
+    color:rgb(240, 6, 107);
+    font-size:20px;
+}
+
+
+img{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+}
+
+video{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+}
+
+body{
+    background: url("../Imagenes/fondo.juego.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+
+}
+
+div{ 
+width: 75%;
+background: rgba(113, 193, 196, 0.822);
+margin: 25px;
+padding: 5px;
+border: 5px solid rgba(28, 102, 102, 0.733) ;
+}
+
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: rgba(189, 145, 88, 0.795) ;
+padding: 15px;
+display: inline-block;
+color: rgba(0, 0, 0, 0.815);
+box-shadow: 8px 8px 8px rgba(177, 150, 102, 0.74);
+}
+
+a:hover{
+box-shadow: 4px 4px 4px rgba(162, 168, 104, 0.651) ;
+background: rgba(90, 141, 134, 0.712) ;
+color: rgba(0, 0, 0, 0.733) ;
+}
+
+
+a:active{
+box-shadow: none;
+background: rgba(103, 111, 185, 0.747) ;
+color: black;
+
+}

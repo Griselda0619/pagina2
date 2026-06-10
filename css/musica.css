@@ -1,0 +1,82 @@
+h1{
+
+color:rgb(255, 0, 0);
+font-size:45px;
+font-family:'Arial'; 
+}
+h2{
+
+color:rgb(255, 145, 0);
+font-size:35px;
+}
+h3{
+
+color:rgba(127, 236, 255, 0.548);
+font-size:30px;
+}
+
+p{
+
+    color:rgba(6, 19, 202, 0.651);
+    font-size:20px;
+}
+
+img{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+}
+
+video{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #54f527d3; 
+}
+
+body{
+    background: url("../Imagenes/fondo.musica.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    
+
+
+}
+
+
+div{ 
+width: 75%;
+background: rgb(99, 206, 162);
+margin: 25px;
+padding: 5px;
+border: 5px solid rgba(27, 204, 65, 0.723) ;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: rgba(185, 57, 132, 0.849) ;
+padding: 15px;
+display: inline-block;
+color: rgba(0, 0, 0, 0.815);
+box-shadow: 8px 8px 8px rgba(187, 92, 97, 0.74);
+}
+
+a:hover{
+box-shadow: 4px 4px 4px rgba(104, 132, 168, 0.651) ;
+background: rgba(143, 187, 130, 0.712) ;
+color: rgba(0, 0, 0, 0.733) ;
+}
+
+
+a:active{
+box-shadow: none;
+background: rgba(62, 163, 155, 0.76) ;
+color: black;
+
+}

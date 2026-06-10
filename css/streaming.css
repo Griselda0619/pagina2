@@ -1,0 +1,82 @@
+h1{
+
+color:rgba(255, 0, 0, 0.76);
+font-size:45px;
+font-family:'Arial'; 
+}
+h2{
+
+color:rgba(57, 240, 7, 0.999);
+font-size:35px;
+}
+h3{
+
+color:rgba(29, 216, 16, 0.9);
+font-size:30px;
+}
+
+p{
+
+    color:rgb(5, 243, 227);
+    font-size:20px;
+}
+
+img{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #278ef5de; 
+}
+
+video{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #7d27f5e5; 
+}
+
+body{
+    background: url("../Imagenes/fond.strim.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+
+}
+
+
+div{ 
+width: 75%;
+background: rgba(209, 102, 177, 0.774);
+margin: 25px;
+padding: 5px;
+border: 5px solid rgba(68, 19, 61, 0.575) ;
+}
+
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: rgba(195, 90, 221, 0.795) ;
+padding: 15px;
+display: inline-block;
+color: rgba(0, 0, 0, 0.815);
+box-shadow: 8px 8px 8px rgba(187, 92, 187, 0.336);
+}
+
+a:hover{
+box-shadow: 4px 4px 4px rgba(100, 139, 175, 0.575) ;
+background: rgba(85, 153, 144, 0.747) ;
+color: rgb(0, 0, 0) ;
+}
+
+
+a:active{
+box-shadow: none;
+background: rgba(116, 72, 189, 0.637) ;
+color: rgb(0, 0, 0);
+
+}
